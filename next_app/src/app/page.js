@@ -556,17 +556,6 @@ const Home = () => {
                                         <i className="fab fa-whatsapp"></i> +92 320 3000555
                                     </a>
                                 </p>
-                                <p>
-                                    <a
-                                        href="https://wa.me/923343474707"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="sidebar-phone"
-                                        aria-label="Chat with Faisalabad office on WhatsApp"
-                                    >
-                                        <i className="fab fa-whatsapp"></i> +92 334 3474707
-                                    </a>
-                                </p>
                             </div>
                             <div className="sidebar-item">
                                 <h3><i className="fas fa-envelope"></i> Email Us</h3>
